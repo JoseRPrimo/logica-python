@@ -1,19 +1,19 @@
-def senhaCorreta(senhaCadastrada, senhaInserida):
-    if senhaCadastrada==senhaInserida:
+def senha_correta(senha_cadastrada, senhaInserida):
+    if senha_cadastrada==senhaInserida:
         return True
     else:
         return False
 
-senhaCadastrada = "83145"
+senha_cadastrada = "83145"
 
-numeroTentativas = 0
-while numeroTentativas<3:
-    solicitarSenha = input("Digite aqui sua senha: ")
-    if senhaCorreta(senhaCadastrada, solicitarSenha):
+numero_tentativas = 0
+while numero_tentativas<3:
+    solicitar_senha = input("Digite aqui sua senha: ")
+    if senha_correta(senha_cadastrada, solicitar_senha):
         print("Acesso liberado")
         break
     else:
         print("Senha incorreta")
-        numeroTentativas = numeroTentativas+1
-        if numeroTentativas == 3:
+        numero_tentativas +=1
+        if numero_tentativas == 3:
             print("Numero de tentativas excedido")

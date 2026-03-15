@@ -6,7 +6,7 @@ maior=n1
 
 if n2>maior:
     maior=n2
-elif n3>maior:
+if n3>maior:
     maior=n3
 
 print(f"O maior numero é: {maior}")

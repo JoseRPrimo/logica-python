@@ -1,4 +1,4 @@
-def valorImposto(salario):
+def valor_imposto(salario):
     if salario<=2000:
         return 0
     elif salario>2000 and salario<=4000:
@@ -9,8 +9,8 @@ def valorImposto(salario):
         return 0.3
 
 salario = float(input("Digite seu salario: "))
-taxa = salario*valorImposto(salario)
-salarioReceber = salario - taxa
+taxa = salario*valor_imposto(salario)
+salario_receber = salario - taxa
 print(f"Seu salario: {salario:.2f}")
 print(f"Valor do imposto: {taxa:.2f}")
-print(f"Salario a receber: {salarioReceber:.2f}")
+print(f"Salario a receber: {salario_receber:.2f}")
